@@ -1,0 +1,4 @@
+repository "Explore The Boyolali 2026-05-17_17-06-06/Explore The Boyolali@18968428132165@cloud"
+  path "/"
+    br "/main"
+    co "/main"
